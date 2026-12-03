@@ -1,0 +1,123 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>NaviGator | Sarah Nash, 2026</title>
+<link href="https://fonts.googleapis.com/css?family=Carter+One" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css?family=Wellfleet" rel="stylesheet">
+<style type="text/css">
+body {
+    margin: 0;
+    background-image: url(main-place-image-colombia.jpg);
+    background-size: cover;
+    height: 100vh;
+    background-position: center center;
+}
+header {
+    height: 72px;
+    background-color: #467014;
+}
+.logo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+wrapper {
+    width: 1366px;
+    height: 700px;
+    margin: auto;
+    display: block;
+    background-color: rgba(255,255,255,0.50);
+}
+#Tabs1 ul {
+    background-image: none;
+    border: none;
+    background-color: transparent;
+}
+#Tabs1 {
+    background-color: rgba(255,255,255,0.50);
+    background-image: none;
+}
+#tabs-1, #tabs-2, #tabs-3, #tabs-4, #tabs-5 {
+    background-color: rgba(255,255,255,0.50);
+}
+.search {
+    background-color: #0D5AB9;
+    border-radius: 20px;
+    padding: 10px;
+    color: white;
+}
+.option {
+    margin: 5px;
+    border-radius: 5px;
+    padding: 10px;
+    border-style: solid;
+    border-width: thin;
+}
+h1 {
+    color: #33550a;
+    font-family: 'Carter One';
+    font-size: 50px;
+    text-align: center;
+    padding: 40px;
+}
+#slogan {
+    color: #33550a;
+    font-family: 'Wellfleet';
+    font-size: 24px;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+<link href="jQueryAssets/jquery.ui.core.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.theme.min.css" rel="stylesheet" type="text/css">
+<link href="jQueryAssets/jquery.ui.tabs.min.css" rel="stylesheet" type="text/css">
+<script src="jQueryAssets/jquery-1.11.1.min.js"></script>
+<script src="jQueryAssets/jquery.ui-1.10.4.tabs.min.js"></script>
+</head>
+
+<body>
+<header><img src="logo.png" alt="NaviGator logo" class="logo"></header>
+<wrapper>
+  <div id="Tabs1">
+    <ul>
+      <li><a href="#tabs-1">Hotels</a></li>
+      <li><a href="#tabs-2">Flights</a></li>
+      <li><a href="#tabs-3">Cars</a></li>
+      <li><a href="#tabs-4">Activities</a></li>
+      <li><a href="#tabs-5">Cruises</a></li>
+    </ul>
+    <div id="tabs-1">
+      <p><input type="text" class="option" placeholder="Leaving from"><input type="text" class="option" placeholder="Going to"><input type="date" class="option"><input type="date" class="option"><select class="option">
+        <option value="0">Number of Travelers</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+      </select><input type="submit" class="search" value="Search"></p>
+    </div>
+    <div id="tabs-2">
+      <p>Content 2</p>
+    </div>
+    <div id="tabs-3">
+      <p><input type="text" placeholder="Pickup" class="option"><input type="text" placeholder="Return" class="option"><input type="date" class="option"><input type="time" class="option"><input type="date" class="option"><input type="time" class="option"><input type="submit" class="search" value="Search"></p>
+    </div>
+    <div id="tabs-4">
+      <p>Content 4</p>
+    </div>
+    <div id="tabs-5">
+      <p>Content 5</p>
+    </div>
+  </div>
+  <h1>Welcome to NaviGator!</h1>
+  <p id="slogan">With our help, booking is as easy as swimming.</p>
+</wrapper>
+<script type="text/javascript">
+$(function() {
+	$( "#Tabs1" ).tabs(); 
+});
+</script>
+</body>
+</html>
