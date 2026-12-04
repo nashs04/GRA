@@ -35,11 +35,13 @@ wrapper {
     background-color: transparent;
 }
 #Tabs1 {
-    background-color: rgba(255,255,255,0.50);
+    background-color: transparent;
     background-image: none;
+	border: 0;
 }
 #tabs-1, #tabs-2, #tabs-3, #tabs-4, #tabs-5 {
-    background-color: rgba(255,255,255,0.50);
+    border-radius: 6px;
+    background-color: rgba(255,255,255,0.60);
 }
 .search {
     background-color: #0D5AB9;
@@ -79,6 +81,11 @@ footer {
     color: white;
     font-family: sans-serif;
 }
+#Tabs1 ul li {
+    margin: 4px;
+    border-radius: 8px;
+    border-width: thin;
+}
 </style>
 <link href="jQueryAssets/jquery.ui.core.min.css" rel="stylesheet" type="text/css">
 <link href="jQueryAssets/jquery.ui.theme.min.css" rel="stylesheet" type="text/css">
@@ -110,16 +117,30 @@ footer {
       </select><input type="submit" class="search" value="Search"></p>
     </div>
     <div id="tabs-2">
-      <p>Content 2</p>
+      <p><input type="text" class="option" placeholder="Leaving from"><input type="date" class="option"><input type="text" class="option" placeholder="Going to"><input type="date" class="option"><select class="option">
+        <option value="0">Number of Travelers</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+      </select><input type="submit" class="search" value="Search"></p>
     </div>
     <div id="tabs-3">
       <p><input type="text" placeholder="Pickup" class="option"><input type="text" placeholder="Return" class="option"><input type="date" class="option"><input type="time" class="option"><input type="date" class="option"><input type="time" class="option"><input type="submit" class="search" value="Search"></p>
     </div>
     <div id="tabs-4">
-      <p>Content 4</p>
+      <p><input type="text" class="option" placeholder="Going to"><input type="date" class="option"><input type="submit" class="search" value="Search"></p>
     </div>
     <div id="tabs-5">
-      <p>Content 5</p>
+      <p><input type="text" class="option" placeholder="Going to"><input type="date" class="option"><select class="option">
+        <option value="0">Duration</option>
+        <option value="1">1 weeks</option>
+        <option value="2">2 weeks</option>
+        <option value="3">3 weeks</option>
+        <option value="4">4 weeks</option>
+      </select><input type="submit" class="search" value="Search"></p>
     </div>
   </div>
   <h1>Welcome to NaviGator!</h1>
